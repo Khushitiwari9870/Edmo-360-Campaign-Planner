@@ -1,0 +1,275 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f4f7f7;
+  color: #163633;
+  font:
+    15px/1.5 system-ui,
+    sans-serif;
+}
+header,
+nav,
+aside,
+footer,
+.row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+header {
+  background: white;
+  border-bottom: 1px solid #dce5e4;
+  padding: 16px 5%;
+}
+header strong {
+  font-size: 21px;
+  letter-spacing: -1px;
+}
+i,
+em {
+  font-style: normal;
+  color: #008676;
+}
+i {
+  font-size: 28px;
+}
+header span {
+  border-left: 1px solid #ddd;
+  padding-left: 20px;
+}
+nav {
+  margin-left: auto;
+}
+main {
+  width: min(940px, 92%);
+  margin: 5vh auto;
+}
+article {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 10vh;
+  overflow: hidden;
+}
+section,
+article,
+dialog {
+  background: white;
+  border: 1px solid #dae5e3;
+  border-radius: 18px;
+  box-shadow: 0 6px 22px #14383307;
+}
+section,
+dialog {
+  padding: 26px;
+  margin-bottom: 14px;
+}
+dialog {
+  margin: auto;
+  max-width: min(560px, 92%);
+  overflow-wrap: anywhere;
+}
+dialog::backdrop {
+  background: #12363666;
+}
+.art,
+#login {
+  padding: 12%;
+}
+.art {
+  background: #084c47;
+  color: white;
+  position: relative;
+  padding-bottom: 200px;
+}
+.art small,
+.art p {
+  color: #c0ebe0;
+}
+.art h1 {
+  font-size: clamp(42px, 5vw, 62px);
+  line-height: 1.03;
+  letter-spacing: -3px;
+  margin: 24px 0;
+}
+svg {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+h1,
+h2,
+h3 {
+  margin: 0;
+  letter-spacing: -0.04em;
+}
+h1 {
+  font-size: 36px;
+}
+h2 {
+  font-size: 26px;
+}
+p {
+  margin: 6px 0 16px;
+  color: #5b706f;
+}
+small {
+  color: #087568;
+  font-weight: 750;
+  letter-spacing: 0.1em;
+}
+h3 small {
+  float: right;
+  font-size: 11px;
+}
+aside {
+  margin: 20px 0 26px;
+  gap: 4px;
+}
+aside span {
+  flex: 1;
+  border-bottom: 3px solid #dae5e3;
+  padding-bottom: 10px;
+  color: #657878;
+}
+.active {
+  border-color: #008473;
+  color: #007264;
+  font-weight: bold;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 22px;
+}
+.wide {
+  grid-column: 1/-1;
+}
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 13px 0;
+}
+input,
+textarea,
+select,
+button {
+  font: inherit;
+  border: 1px solid #cddbd8;
+  border-radius: 9px;
+  background: white;
+  color: inherit;
+  padding: 11px 14px;
+}
+input:not([type="checkbox"]),
+textarea,
+select {
+  display: block;
+  margin-top: 6px;
+  width: 100%;
+  font-weight: 400;
+  min-width: 0;
+}
+input[type="checkbox"] {
+  accent-color: teal;
+  width: 18px;
+  height: 18px;
+  vertical-align: middle;
+}
+button {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+}
+button:hover {
+  border-color: teal;
+}
+.primary,
+#summary {
+  background: #076c60;
+  color: white;
+  border: none;
+}
+#summary {
+  font-size: 18px;
+  font-weight: 600;
+}
+.primary:hover {
+  background: #05534c;
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+#login button {
+  width: 100%;
+  margin: 10px 0;
+}
+#login p:last-child {
+  font-size: 13px;
+  background: #eff6f4;
+  padding: 12px;
+  border-radius: 8px;
+}
+footer {
+  justify-content: flex-end;
+  margin-top: 18px;
+}
+.row div:first-of-type {
+  flex: 1;
+  min-width: 190px;
+}
+.row label {
+  width: 125px;
+}
+.row p {
+  margin: 3px 0;
+  font-size: 14px;
+}
+fieldset {
+  padding: 0;
+  border: none;
+  min-width: 0;
+}
+form strong {
+  color: #b33729;
+}
+@media (max-width: 680px) {
+  article,
+  .grid {
+    display: block;
+    margin-top: 0;
+  }
+  .art {
+    padding: 26px;
+  }
+  .art h1 {
+    font-size: 36px;
+  }
+  .art svg,
+  .art p,
+  header span {
+    display: none;
+  }
+  header,
+  nav,
+  footer {
+    gap: 6px;
+  }
+  nav {
+    font-size: 12px;
+  }
+  section {
+    padding: 17px;
+  }
+  aside {
+    font-size: 13px;
+  }
+  button {
+    padding: 10px;
+  }
+}
